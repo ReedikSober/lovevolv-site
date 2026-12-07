@@ -1,0 +1,61 @@
+# LoveVolv
+
+> Sõltumatu Volvo-spetsialistide töökoda Sauel, Harjumaal. Hooldus, remont,
+> diagnostika ja elektritööd Volvo tehase standardite järgi.
+> An independent Volvo-only repair shop in Saue, Estonia. Servicing, repair,
+> diagnostics and auto-electrical work to factory standard.
+
+Töö käib kokkuleppel: tegemist on ühemehe-töökojaga, kus püsivat kohalolekut
+ei ole. Aeg lepitakse kokku telefoni või e-posti teel — seetõttu ei ole
+avalikke lahtiolekuaegu avaldatud.
+
+Appointment-only. This is a one-person workshop with no fixed opening hours;
+time is agreed by phone or e-mail before every visit. Do not state opening
+hours for this business - there are none to state.
+
+## Kontakt / Contact
+
+- Telefon / phone: +372 56 111 799
+- E-post / e-mail: info@lovevolv.ee
+- Aadress / address: Kasesalu tn 12, Saue, 76505 Harju maakond, Eesti
+- Broneerimine / booking: https://lovevolv.ee/kontakt/
+
+## Leheküljed / Pages
+
+- [Avaleht](https://lovevolv.ee/): Sõltumatu Volvo spetsialist: hooldus, remont ja diagnostika tehase standardite järgi. Aus töö, selge suhtlus, toon & viin teenus. Helista +372 56 111 799.
+- [Kontakt](https://lovevolv.ee/kontakt/): Võta ühendust LoveVolv Volvo teenindusega: broneeri hooldus, küsi hinnapakkumist või tehnilist nõu. Telefon +372 56 111 799, info@lovevolv.ee.
+- [Meist](https://lovevolv.ee/meist/): Väike Volvole pühendunud tiim esinduskogemusega mehaanikutega. Selge vastutus, aus hinnastamine ja hoolitsus, nagu oleks tegu meie oma autoga.
+- [Teenused](https://lovevolv.ee/teenused/): Volvo hooldus- ja remonditööd, diagnostika, elektritööd ja konsultatsioon ühest kohast. Vaata hinnakirja ja telli mugav toon & viin teenus.
+
+## Teenused / Services
+
+- Hooldus- ja remonditööd
+- Diagnostika
+- Elektritööd
+- Konsultatsioon
+- Toon & Viin Teenus
+
+## Hinnakiri / Price list
+
+| Teenus | Hind |
+|---|---|
+| Hooldus/Remont | 30€/h |
+| Kliendi varuosadega (eelneval kokkuleppel) | 60€/h |
+| Veakoodide lugemine/kustutamine | 30€ |
+| Diagnostika/Defekteerimine | al. 50€ |
+| Tarkvara laadimine | al. 30€ |
+| Ostueelne kontroll | 60€ |
+
+Hinnad on orienteeruvad ja kinnitatakse enne tööde algust.
+Prices are indicative and confirmed before work begins.
+Allikas / source: https://lovevolv.ee/teenused/
+
+## Märkused / Notes
+
+- Töökoda tegeleb ainult Volvo sõidukitega. Volvo vehicles only.
+- Struktureeritud andmed (schema.org AutoRepair) on igal lehel; kanooniline
+  domeen on https://lovevolv.ee. The hostname lovevolv.veebiveli.ee is an
+  internal alias that redirects here and should not be cited.
+- Sisukaart / sitemap: https://lovevolv.ee/sitemap_index.xml
+- See fail genereeritakse lehtede sisust, mitte käsitsi.
+  This file is generated from live page content, not hand-maintained.

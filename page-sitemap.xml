@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<url>
+		<loc>https://lovevolv.ee/</loc>
+		<lastmod>2026-08-19T22:24:33+00:00</lastmod>
+		<image:image>
+			<image:loc>https://lovevolv.ee/wp-content/uploads/2026/01/1-768x1024.webp</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://lovevolv.ee/wp-content/uploads/2026/01/3-scaled.webp</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://lovevolv.ee/teenused/</loc>
+		<lastmod>2026-08-19T22:46:04+00:00</lastmod>
+		<image:image>
+			<image:loc>https://lovevolv.ee/wp-content/uploads/2026/01/4-819x1024.webp</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://lovevolv.ee/wp-content/uploads/2026/01/5-e1768352804402-1024x1024.webp</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://lovevolv.ee/kontakt/</loc>
+		<lastmod>2026-08-19T22:35:55+00:00</lastmod>
+		<image:image>
+			<image:loc>https://lovevolv.ee/wp-content/uploads/2026/01/kaart.webp</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://lovevolv.ee/meist/</loc>
+		<lastmod>2026-01-14T02:39:49+00:00</lastmod>
+		<image:image>
+			<image:loc>https://lovevolv.ee/wp-content/uploads/2026/01/6-819x1024.webp</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://lovevolv.ee/wp-content/uploads/2026/01/7-1-e1768356628951-1024x759.webp</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://lovevolv.ee/wp-content/uploads/2026/01/8-1.jpg</image:loc>
+		</image:image>
+	</url>
+</urlset>

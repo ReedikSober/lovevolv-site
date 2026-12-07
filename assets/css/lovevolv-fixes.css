@@ -1,0 +1,39 @@
+/* Fixes to mistakes found on the live WordPress site while copying it (2026-12-08).
+   Loaded last. Delete a block to get the old behaviour back. Wording, prices and photos are untouched. */
+
+/* 1. Consent box: the tick used a Font Awesome glyph (content '\f00c') but the font is not loaded
+      on the live site, so a ticked box showed a "missing character" square. Draw the tick as an SVG.
+      Also give the hidden checkbox a visible keyboard focus ring (it had none). */
+body .contact-form .elementor-field-group-consent .elementor-field-option label:before {
+  content: "\200b"; /* zero-width space: keeps the box the same height as the glyph did */
+}
+body .contact-form .elementor-field-group-consent input[type=checkbox]:checked + label:before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 11'%3E%3Cpath fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' d='M1.5 5.6 5 9 12.5 1.8'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 12px 10px;
+}
+body .contact-form .elementor-field-group-consent input[type=checkbox]:focus-visible + label:before {
+  outline: 3px solid #D4A017;
+  outline-offset: 2px;
+}
+
+/* 2. Teenused, price list box: a fixed width of 800px made the page scroll sideways
+      between 767px and about 800px wide (up to 33px). Never wider than the screen. */
+.elementor-23 .elementor-element.elementor-element-a31dcd6 {
+  max-width: 100%;
+}
+
+/* 3. Meist, button row beside the quote: at 768-830px wide the second button stuck out of the
+      screen (up to 6px). Let the two buttons wrap onto a second line when they do not fit. */
+@media (min-width: 768px) and (max-width: 830px) {
+  .elementor-21 .elementor-element.elementor-element-760c003 {
+    flex-wrap: wrap;
+  }
+}
+
+/* 4. Mobile menu: the current page was gold (#D4A017) on the pale menu panel, contrast 2.0:1.
+      A darker gold of the same hue gives 5.6:1. The desktop header (gold on navy) is untouched. */
+.elementor-36 .elementor-element.elementor-element-1000360 .elementor-nav-menu--dropdown a.elementor-item-active {
+  color: #7A5800;
+}

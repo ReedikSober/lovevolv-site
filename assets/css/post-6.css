@@ -1,0 +1,73 @@
+.elementor-kit-6{--e-global-color-primary:#003057;--e-global-color-secondary:#2C2C2C;--e-global-color-text:#2C2C2C;--e-global-color-accent:#D4A017;--e-global-color-e3661f5:#F5F7FA;--e-global-color-5fbd1f1:#D7DCE0;--e-global-typography-primary-font-family:"Montserrat";--e-global-typography-primary-font-weight:600;--e-global-typography-secondary-font-family:"Montserrat";--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-family:"Montserrat";--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Montserrat";--e-global-typography-accent-font-weight:500;font-size:18px;font-weight:400;}.elementor-kit-6 e-page-transition{background-color:#FFBC7D;}.elementor-kit-6 h1{font-size:48px;font-weight:700;}.elementor-kit-6 h2{font-size:36px;font-weight:600;}.elementor-kit-6 h3{font-size:28px;font-weight:600;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1140px;}.e-con{--container-max-width:1140px;--container-default-padding-top:0px;--container-default-padding-right:0px;--container-default-padding-bottom:0px;--container-default-padding-left:0px;}.elementor-widget:not(:last-child){--kit-widget-spacing:20px;}.elementor-element{--widgets-spacing:20px 20px;--widgets-spacing-row:20px;--widgets-spacing-column:20px;}{}h1.entry-title{display:var(--page-title-display);}@media(max-width:1024px){.elementor-kit-6{font-size:17px;}.elementor-kit-6 h1{font-size:40px;}.elementor-kit-6 h2{font-size:30px;}.elementor-kit-6 h3{font-size:24px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-kit-6{font-size:16px;}.elementor-kit-6 h1{font-size:32px;}.elementor-kit-6 h2{font-size:26px;}.elementor-kit-6 h3{font-size:22px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}/* Start custom CSS */@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translate3d(0,-20px,0)
+    }
+
+    to {
+        opacity: 1;
+        transform: none
+    }
+}
+
+.elementor-element.fadeInDown {
+    animation-name: fadeDown
+}
+
+@keyframes fadeLeft {
+    from {
+        opacity: 0;
+        transform: translate3d(-20px,0,0)
+    }
+
+    to {
+        opacity: 1;
+        transform: none
+    }
+}
+
+.elementor-element.fadeInLeft {
+    animation-name: fadeLeft
+}
+
+@keyframes fadeRight {
+    from {
+        opacity: 0;
+        transform: translate3d(20px,0,0)
+    }
+
+    to {
+        opacity: 1;
+        transform: none
+    }
+}
+
+.elementor-element.fadeInRight {
+    animation-name: fadeRight
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translate3d(0,20px,0)
+    }
+
+    to {
+        opacity: 1;
+        transform: none
+    }
+}
+
+.elementor-element.fadeInUp {
+    animation-name: fadeUp
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+.elementor-element {
+  scroll-margin-top: 50px;
+}
+}/* End custom CSS */

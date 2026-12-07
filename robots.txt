@@ -1,0 +1,49 @@
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://lovevolv.ee/sitemap.xml
+
+# AI assistants and answer engines are welcome here.
+# Machine-readable summary of this site: https://lovevolv.ee/llms.txt
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /wp-admin/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /wp-admin/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /wp-admin/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /wp-admin/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /wp-admin/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /wp-admin/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /wp-admin/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /wp-admin/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /wp-admin/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /wp-admin/
+
